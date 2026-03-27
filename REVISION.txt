@@ -1,0 +1,7 @@
+REVISION
+spanning-tree vlan vlan-id port-priority priority-num
+network ip-address (will determine the range using classful addressing)
+spanning-tree portfast
+standby group-number ip ip-address
+spanning-tree portfast [edge] default
+IS-IS administrative distance - 115
