@@ -42,8 +42,7 @@
 **COMMANDS:**
 
 * *int g0/1*
-
-&#x09;*switchport port-security*
+	* *switchport port-security*
 
 COMMAND REJECTED: GigabitEthernet0/1 is a dynamic port 
 
@@ -74,69 +73,37 @@ ANOTHER IMPORTANT COMMAND:
 
 Output:
 
-&#x09;Port Security: Enabled
-
-&#x09;Port Status  : Secure-up
-
-&#x09;Violation Mode: Shutdown
-
-&#x09;Aging Time : 0 mins
-
-&#x09;Aging Type: Absolute
-
-&#x09;SecureStatic Address Aging: Disabled
-
-&#x09;Last Source Address:Vlan : 0000.0000.0000:0 (switch has not received any mac addresses yet, so the last source address and the vlan is 0)
-
-&#x09;Security Violation Count: 0 (means no violations have occurred yet)
-
-
-
-
+- Port Security: Enabled
+- Port Status  : Secure-up
+- Violation Mode: Shutdown
+- Aging Time : 0 mins
+- Aging Type: Absolute
+- SecureStatic Address Aging: Disabled
+- Last Source Address:Vlan : 0000.0000.0000:0 (switch has not received any mac addresses yet, so the last source address and the vlan is 0)
+- Security Violation Count: 0 (means no violations have occurred yet)
 
 RE-ENABLING the err-disabled port-secured switchport, however first make sure to disconnect the unauthorized device
 
 * **int g0/1**
-
-&#x09;*shutdown*
-
-&#x09;*no shutdown*
-
-
+	- *shutdown*
+	- *no shutdown*
 
 RE-ENABLING an err-disabled interface with err-disabled recovery
 
 * *show errdisable recovery* (disabled for all reasons by default), we can enable it with a default timer of 5 minutes for 'port-security' violation/reason
-
-
-
 * *errdisable recovery cause psecure-violation*
 * *errdisable recovery interval 180* (to change default recovery time of 300 seconds or 5 mins to 3 mins)
-
-
-
 * *show errdisable* recovery (will now display interfaces that will be enabled at the next timeout) 
 
 
 
 **NOTE: ErrDisable Recovery is useless if you don't remove the device that caused the interface to enter the err-disabled state! OR WORSE, the unauthorized device's MAC could become the new authorized device if the authorized MAC (on the port) was not manually configured and the switch is dynamically letting only one MAC on the interface.**
 
-
-
-
-
 * *switchport port-security mac-address <MAC-address>* (to manually configure what MAC address to allow on the port)
 
+VIOLATION MODES
 
-
-
-
-#### **VIOLATION MODES:**
-
-
-
-* There are 3 different violation modes that determine what the switch will do if an unauthorized frame enters an interface configured with port security.
-
+There are 3 different violation modes that determine what the switch will do if an unauthorized frame enters an interface configured with port security.
 
 
 1. Shutdown (Totally shutdown and stop any traffic from passing if something wrong happens)

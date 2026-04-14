@@ -1,0 +1,33 @@
+- **Virtual Routing & Forwarding** is used to divide a single router into multiple virtual routers.
+	- Similar to how VLANs are used to divide a single switch (LAN) into multiple virtual switches (VLANs).
+- It does this by allowing a router to build multiple separate routing tables.
+	- Interfaces (Layer 3 only) & routes are configured to be in a specific VRF (aka VRF instance).
+	- Router Interfaces, SVIs & Routed ports on multilayer switches can be configured in a VRF.
+- Traffic in one VRF cannot be forwarded out of an interface in another VRF.
+	- As an exception, VRF leaking can be configured to allow traffic to pass between VRF's.
+- VRF is commonly used to facilitate MPLS.
+	- The kind of VRF we are talking about is VRF-lite (VRF without MPLS).
+- VRF is commonly used by service providers to allow one device to carry traffic from multiple customers.
+	- Each customer's traffic is isolated from the others.
+
+#### VRF Configuration
+- Creating the VRF 
+	- *ip vrf CUSTOMER1*
+	- *ip vrf CUSOTMER2*
+- Then assign interfaces to the Virtual Router and Forwarding Interface?
+	- interface g0/0
+		- ip vrf forwarding CUSTOMER1
+	- (If an interface has an IP address configured, the IP address will be removed when you assign the interface to a VRF).
+- Examples:
+	- *interface g0/0*
+		- ip vrf forwarding CUSTOMER1
+		- *ip address 192.168.11.1 255.255.255.252*
+		- *no shutdown*
+	- interface g0/1
+		- ip vrf forwarding CUSTOMER2
+		- *ip address 192.168.12.1 255.255.255.252*
+		- *no shutdown*
+- If there is name subnet on two VRFs, global ping to any one IP address will not work (first of all it wouldn't know which subnet/VRF to ping, secondly the routes to the VRFs are not added to the global routing table, rather in the VRF VRF_name, *show ip route VRF VRF_name*)
+  
+  - *show ip route vrf vrf_name*
+  - *ping vrf vrf_name ip-address*

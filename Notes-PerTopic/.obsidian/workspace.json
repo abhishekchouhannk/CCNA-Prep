@@ -4,20 +4,67 @@
     "type": "split",
     "children": [
       {
-        "id": "2466e81e3a0ae4a6",
+        "id": "d16d54c40a479cff",
         "type": "tabs",
         "children": [
           {
-            "id": "74f0357beffa7e90",
+            "id": "4e1a3c41da934f6f",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Day-59-IntroToNetworkAutomation.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Day-59-IntroToNetworkAutomation"
+            }
+          },
+          {
+            "id": "f85cfd7e3ac6b64e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "DAY-60-AI&MachineLearning.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "DAY-60-AI&MachineLearning"
+            }
+          },
+          {
+            "id": "33e7348018a3a830",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Day-61-Part2(RestAPIAuthentication).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Day-61-Part2(RestAPIAuthentication)"
+            }
+          },
+          {
+            "id": "c0a09c347792aa31",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Day-62-SoftwareDefinedNetworking.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Day-62-SoftwareDefinedNetworking"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -180,9 +227,36 @@
       "bases:Create new base": false
     }
   },
-  "active": "74f0357beffa7e90",
+  "active": "c0a09c347792aa31",
   "lastOpenFiles": [
+    "Pasted image 20260414080726.png",
+    "Day-61-Part2(RestAPIAuthentication).md",
+    "Day-62-SoftwareDefinedNetworking.md",
+    "Pasted image 20260413191201.png",
+    "DAY-60-AI&MachineLearning.md",
+    "Pasted image 20260410115953.png",
+    "Pasted image 20260410115901.png",
+    "Day-59-IntroToNetworkAutomation.md",
+    "Pasted image 20260407215323.png",
+    "Pasted image 20260407215248.png",
+    "Day-58-WirelessConfiguration.md",
+    "Pasted image 20260407134640.png",
+    "Pasted image 20260407134238.png",
+    "Day-57-WirelessSecurity.md",
+    "Pasted image 20260406210014.png",
+    "Pasted image 20260406205548.png",
+    "Pasted image 20260406195727.png",
+    "Day-56-Wireless Architectures.md",
+    "Day-55-Wireless Fundamentals.md",
+    "Day-54-VRF (Virtual Routing & Forwarding) - Part 3.md",
+    "Day-54-Virtualization-Containers (Part 2).md",
+    "Day-53-WANArchitectures.md",
+    "Day-54-Virtualization&Cloud (Part1).md",
+    "Day-49-PortSecurity.md",
     "Day-51-DynamicARPInspection.md",
+    "2026-03-27.md",
+    "Untitled",
+    "Day-52-LanArchitectures.md",
     "2026-03-26.md"
   ]
 }
